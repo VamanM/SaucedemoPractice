@@ -1,0 +1,32 @@
+{
+  "name": "saucedemopractice",
+  "version": "1.0.0",
+  "description": "Business-centric Cypress regression framework for the SauceDemo order placement process.",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --browser electron",
+    "test": "npm run test:regression",
+    "test:regression": "cypress run --browser electron --spec 'cypress/e2e/order-placement/**/*.cy.js'",
+    "test:happy-path": "cypress run --browser electron --spec 'cypress/e2e/order-placement/happy-path/**/*.cy.js'",
+    "test:validation": "cypress run --browser electron --spec 'cypress/e2e/order-placement/validation/**/*.cy.js'",
+    "test:negative-users": "cypress run --browser electron --spec 'cypress/e2e/order-placement/negative-users/**/*.cy.js'",
+    "test:state-management": "cypress run --browser electron --spec 'cypress/e2e/order-placement/state-management/**/*.cy.js'",
+    "test:visual-user": "cypress run --browser electron --spec 'cypress/e2e/order-placement/visual-user/**/*.cy.js'",
+    "test:headed": "cypress run --browser chrome --headed --spec 'cypress/e2e/order-placement/**/*.cy.js'"
+  },
+  "keywords": [
+    "cypress",
+    "regression",
+    "e2e",
+    "saucedemo",
+    "qa",
+    "order-placement"
+  ],
+  "author": "Mihai Vaman",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.13.0"
+  }
+}

@@ -1,0 +1,18 @@
+module.exports = {
+  standard: {
+    username: 'standard_user',
+    password: 'secret_sauce',
+  },
+  lockedOut: {
+    username: 'locked_out_user',
+    password: 'secret_sauce',
+  },
+  visual: {
+    username: 'visual_user',
+    password: 'secret_sauce',
+  },
+  invalid: {
+    username: 'standard_user',
+    password: 'wrong_password',
+  },
+};
